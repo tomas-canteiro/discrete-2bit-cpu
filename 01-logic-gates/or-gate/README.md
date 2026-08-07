@@ -39,8 +39,8 @@ The table below shows the logic values of the circuit relative to each input's s
 | Case | `Input_A` | `Input_B` | Output (LED) |
 | :---: | :---: | :---: | :---: |
 | **Case 1** | 0 $(\text{GND})$ | 0 $(\text{GND})$ | 0 (LOW) |
-| **Case 2** | 0 $(\text{GND})$ | 1 $(\text{+5V})$ | 1 (LOW) |
-| **Case 3** | 1 $(\text{+5V})$ | 0 $(\text{GND})$ | 1 (LOW) |
+| **Case 2** | 0 $(\text{GND})$ | 1 $(\text{+5V})$ | 1 (HIGH) |
+| **Case 3** | 1 $(\text{+5V})$ | 0 $(\text{GND})$ | 1 (HIGH) |
 | **Case 4** | 1 $(\text{+5V})$ | 1 $(\text{+5V})$ | 1 (HIGH) |
 
 
