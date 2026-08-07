@@ -1011,7 +1011,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 26.67 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1061,7 +1061,7 @@
 			(uuid "6cb4050d-c454-445c-ae1b-edb0490a9841")
 		)
 		(instances
-			(project "and_gate"
+			(project "and-gate"
 				(path "/ee7d649c-2e9e-47e1-b969-4be205296fc2"
 					(reference "R2")
 					(unit 1)
@@ -1139,7 +1139,7 @@
 			(uuid "2850e9bf-dd81-49d6-a206-1385cdeed436")
 		)
 		(instances
-			(project "and_gate"
+			(project "and-gate"
 				(path "/ee7d649c-2e9e-47e1-b969-4be205296fc2"
 					(reference "#PWR01")
 					(unit 1)
@@ -1217,7 +1217,7 @@
 			(uuid "480d73eb-ea69-40d8-9eb7-dac57f336676")
 		)
 		(instances
-			(project "and_gate"
+			(project "and-gate"
 				(path "/ee7d649c-2e9e-47e1-b969-4be205296fc2"
 					(reference "#PWR06")
 					(unit 1)
@@ -1326,7 +1326,7 @@
 			(uuid "63b9db1a-1d47-428d-8330-0dddc55391a2")
 		)
 		(instances
-			(project "and_gate"
+			(project "and-gate"
 				(path "/ee7d649c-2e9e-47e1-b969-4be205296fc2"
 					(reference "Q1")
 					(unit 1)
@@ -1417,7 +1417,7 @@
 			(uuid "ff764fdd-42e9-4591-b9f6-ae12f91d85cb")
 		)
 		(instances
-			(project "and_gate"
+			(project "and-gate"
 				(path "/ee7d649c-2e9e-47e1-b969-4be205296fc2"
 					(reference "D1")
 					(unit 1)
@@ -1447,7 +1447,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 26.67 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1497,7 +1497,7 @@
 			(uuid "c4fd9f75-dfc4-4cbb-adb8-d2f240e145b7")
 		)
 		(instances
-			(project "and_gate"
+			(project "and-gate"
 				(path "/ee7d649c-2e9e-47e1-b969-4be205296fc2"
 					(reference "R3")
 					(unit 1)
@@ -1577,7 +1577,7 @@
 			(uuid "c27ac6bc-36d1-4c0b-a09a-1f535d95c58f")
 		)
 		(instances
-			(project "and_gate"
+			(project "and-gate"
 				(path "/ee7d649c-2e9e-47e1-b969-4be205296fc2"
 					(reference "R1")
 					(unit 1)
@@ -1686,7 +1686,7 @@
 			(uuid "4ea80731-e67a-41d8-a854-6dfb6e7e2ef2")
 		)
 		(instances
-			(project "and_gate"
+			(project "and-gate"
 				(path "/ee7d649c-2e9e-47e1-b969-4be205296fc2"
 					(reference "Q2")
 					(unit 1)

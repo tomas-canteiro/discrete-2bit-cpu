@@ -91,3 +91,9 @@ To guarantee full saturation of both transistors to provide reliable switches, t
 $$I_{B(min)} = \frac{I_{R_{1}}}{\beta} = \frac{9.63\text{mA}}{420} \approx 0.00002293\text{A} = 22.93\mu\text{A}$$
 
 Since both $I_{R_{2}} (205\mu\text{A})$ and $I_{R_{3}} (215\mu\text{A})$ exceed $I_{B(min)}$ by roughly **9 times**, both $Q_{1}$ and $Q_{2}$ are in full saturation.
+
+### 3.4 Maximum Supply Current
+
+Maximum supply current occurs when both transistors are simultaneously saturated: `Input_A` $\text{+5V}$ (1) and `Input_B` $\text{+5V}$ (1)
+
+$$I_{GND} = I_{R_{1}} + I_{R_{2}} + I_{R_{3}} \iff I_{GND} = 9.63\text{mA} + 0.205\text{mA} + 0.215\text{mA} = 10.05\text{mA}$$
